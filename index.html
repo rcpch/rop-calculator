@@ -90,9 +90,7 @@
             required
             min="22"
             max="42"
-            value="30"
         />
-
         <label for="gestational_age_days">
             Gestational age (days) [0-6]:
         </label>
@@ -102,19 +100,16 @@
             required
             min="0"
             max="6"
-            value="0"
         />
 
         <label for="birth_weight">
             Birth weight (grams) [200-4,500]:
         </label>
         <input
-            id="birth_weight"
-            type="number"
-            value="1500" 
-            required
-            min="200"
-            max="4500"
+	 id="birth_weight"
+	 type="text"
+	 inputmode="numeric"
+	 required
         />
 
         <label for="date_of_birth">
@@ -124,7 +119,6 @@
             id="date_of_birth"
             type="date"
             required
-            value="2026-01-01"
         />
     </form>
     <div id="not-eligible" class="output">
