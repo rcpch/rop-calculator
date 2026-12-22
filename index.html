@@ -24,7 +24,8 @@
 
         input {
             margin-bottom: 0.8em;
-            font-size: 1.4em;
+            font-size: 1.2em;
+	    font-family: "Montserrat", sans-serif;
         }
 
         input:invalid {
@@ -78,7 +79,7 @@
     </style>
 </head>
 <body>
- <h1>RCPCH ROP Window Calculator</h1>
+ <h1>RCPCH Screening of ROP calculator</h1>
     <form>
         <label for="gestational_age_weeks">
             Gestational age (weeks) [22-42]:
@@ -105,10 +106,11 @@
             Birth weight (grams) [200-4,500]:
         </label>
         <input
-	 id="birth_weight"
-	 type="text"
-	 inputmode="numeric"
-	 required
+	id="birth_weight"
+	type="number"
+	required
+	min="200"
+	max="4500"
         />
 
         <label for="date_of_birth">
@@ -165,12 +167,14 @@
         </div>
     </div>
     <div style="border-top: 1px solid silver; padding-top: 1em; margin-top: 1em;">
-        <p style="font-size: 1em; color: black;">
-            For full information and instructions, go to the 
-		<a href="https://www.rcpch.ac.uk/ROP-calculator">
-		RCPCH website.
-		</a>
-        </p>
+        <p style="font-size: 1.2em; color: black;">
+            <strong> Disclaimer:</strong> The results provided by this calculator are only indicative and should never be used in place of, or in opposition to, guidance from qualified medical professionals. 
+	</p>
+	<p style="font-size: 1.2em; color: black;">
+   	 See 
+   	 <a href="https://www.rcpch.ac.uk/resources/screening-retinopathy-prematurity-rop-clinical-guideline">RCPCH Screening of ROP clinical guideline</a>
+ 	   for more information.
+	</p>
 	    </div>
     <script src="https://cdn.jsdelivr.net/npm/luxon@3.5.0/build/global/luxon.min.js"></script>
     <script type="text/javascript">
