@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <title>RCPCH ROP Window Calculator</title>
+    <title>RCPCH Screening of ROP calculator</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -121,7 +121,7 @@
         />
     </form>
     <div id="not-eligible" class="output">
-        <h2>Not Eligible</h2>
+        <h2>Not eligible for screening</h2>
         <p>
            All infants less than 31 weeks gestational age (up to and including 30 weeks
            and 6 days) OR less than 1501g birth weight should be examined to screen for
@@ -130,14 +130,14 @@
         </p>
     </div>
     <div id="consider-eligible" class="output">
-        <h2>Consider for Examination</h2>
+        <h2>Consider screening</h2>
         <p>
             Infants born more than 1500g and between 31+0 weeks' and 31+6 weeks' gestational age should be
             considered for examination. [Evidence level: Low (Grade: D)]
         </p>
     </div>
     <div id="screening-window" class="output">
-	<h2>Complete ROP screening in this window</h2>
+	<h2>Window for the first ROP screening:</h2>
  	<br>
         <div class="screening-window">
             <div class="screening-window__label">
@@ -165,36 +165,13 @@
         </div>
     </div>
     <div style="border-top: 1px solid silver; padding-top: 1em; margin-top: 1em;">
-        <h2>Disclaimer</h2>
-        <p style="font-size: 0.8em; color: gray;">
-            The results provided by this calculator are only indicative and should never be
-            used in place of, or in opposition to, guidance from qualified medical professionals.
-            If you have any feedback about this calculator, please get in touch with us by emailing guidelines@rcpch.ac.uk.
+        <p style="font-size: 1em; color: black;">
+            For full information and instructions, go to the 
+		<a href="https://www.rcpch.ac.uk/ROP-calculator">
+		RCPCH website.
+		</a>
         </p>
-	<h2>FAQ</h2>
-	<h3>What is the ROP calculator? </h3>
-	<p style="font-size: 0.8em; color: gray;">
-		This calculator helps identify the required ROP screening window for preterm babies.
-	</p>
-	<h3>What guidelines does it use and where can I find them? </h3>
-	<p style="font-size: 0.8em; color: gray;">
-		This calculator uses the revised 2024 UK Screening of Retinopathy of Prematurity (ROP) 
-			<a href="https://www.rcpch.ac.uk/resources/screening-retinopathy-prematurity-rop-clinical-guideline"> 
-			clinical guidelines 
-			</a>
-	</p>
-	<h3>How can I use it? </h3>
-	<p style="font-size: 0.8em; color: gray;">
-		To use the calculator, enter the baby's gestational age in weeks and days, birthweight in grams and date of birth. The calculator will then indicate the start and end dates of the required screening window.
-	</p>
-	<h3>How does it work? </h3>
-	<p style="font-size: 0.8em; color: gray;">
-		The calculator works by calculating the number of days required to meet 31 and 36 weeks postmenstrual age (PMA), then selecting if these totals are greater or less than 28 days. It then picks one of these totals depending on the gestational age of birthweight of the baby. This calculation is added to the 'Date of Birth' which identifies the 'Start’ date then adds 6 days to make the ‘End’ date, showing the full screening window. More details can be accessed on 
-		<a href="https://github.com/rcpch/rop-calculator"> 
-		GitHub 
-		</a> 
-	</p>
-    </div>
+	    </div>
     <script src="https://cdn.jsdelivr.net/npm/luxon@3.5.0/build/global/luxon.min.js"></script>
     <script type="text/javascript">
         const form = document.querySelector("form");
